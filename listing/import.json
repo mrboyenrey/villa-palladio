@@ -1,0 +1,136 @@
+[
+  {
+    "reference": "VP-002",
+    "title": "Villa Palladio",
+    "slug": "",
+    "price": "5500000",
+    "location": "Los Flamingos · Benahavís · Costa del Sol",
+    "details": [
+      {
+        "label": "INT",
+        "value": "878"
+      },
+      {
+        "label": "BEDS",
+        "value": "5"
+      },
+      {
+        "label": "BATHS",
+        "value": "5"
+      }
+    ],
+    "url": "https://villa-palladio.com/",
+    "price_from": false,
+    "tag": "",
+    "gallery": [
+      {
+        "full": "https://villa-palladio.com/media/pp010-2000.webp",
+        "alt": "Villa Palladio lit at dusk, with the pool in the foreground",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp010-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp004-2000.webp",
+        "alt": "Living and dining room with sliding glass walls and sea views",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp004-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp005-2000.webp",
+        "alt": "Living room with arched timber niches and soft seating",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp005-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp002-2000.webp",
+        "alt": "Double-height entrance hall with the staircase and view through to the garden",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp002-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp006-2000.webp",
+        "alt": "Kitchen with a timber island and bar seating",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp006-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp001-2000.webp",
+        "alt": "Principal bedroom opening onto its own terrace",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp001-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp003-2000.webp",
+        "alt": "Bathroom with a freestanding tub and timber vanity",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp003-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp008-2000.webp",
+        "alt": "Covered terrace and pool at sunset",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp008-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp009-2000.webp",
+        "alt": "Pool and sun loungers with the villa behind",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp009-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp007-2000.webp",
+        "alt": "The entrance facade at dusk, seen across the front lawn",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp007-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp011-2000.webp",
+        "alt": "Three-car garage with cars parked under the timber pergola",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp011-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pp012-2000.webp",
+        "alt": "Aerial view of the villa, pool and gardens against the hills",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pp012-640.webp"
+          }
+        }
+      }
+    ]
+  }
+]

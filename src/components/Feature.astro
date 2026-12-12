@@ -1,0 +1,38 @@
+---
+import { media, srcset } from "../data/property";
+---
+
+<section class="bg-paper">
+  <div class="grid grid-cols-1 lg:grid-cols-12">
+    <div class="lg:col-span-7" data-reveal>
+      <img
+        src={media("pp002", 2000)}
+        srcset={srcset("pp002")}
+        sizes="(min-width: 1024px) 58vw, 100vw"
+        alt="Double-height entrance hall with the staircase and a view through to the garden"
+        width="2000"
+        height="1333"
+        class="h-[62vw] w-full object-cover lg:h-full lg:min-h-[560px]"
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+
+    <div class="lg:col-span-5 lg:flex lg:items-center">
+      <div class="shell w-full py-14 lg:py-24 lg:pl-16 lg:pr-0">
+        <p class="t-label-m mb-7 text-ink/70" data-reveal>The Layout</p>
+        <h2 class="t-display-l max-w-[16ch] font-display" data-reveal style="--reveal-delay:80ms">
+          A house that works.
+        </h2>
+        <p class="t-body-l mt-8 max-w-[46ch] text-ink/75" data-reveal style="--reveal-delay:140ms">
+          You drive into a three-car garage and walk straight through to the kitchen or the living
+          room — a simple, practical layout that makes coming home easy.
+        </p>
+        <p class="t-body-m mt-6 max-w-[46ch] text-ink/60" data-reveal style="--reveal-delay:190ms">
+          A gym with its own shower, a games room, a study, a laundry room and a spacious basement
+          give a family the room it actually needs.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
