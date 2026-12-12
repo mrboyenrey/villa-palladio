@@ -32,7 +32,7 @@ const payload = [
     reference: "VP-002",
     title: "Villa Palladio",
     slug: "",
-    price: "5500000",
+    price: "6500000",
     location: "Los Flamingos · Benahavís · Costa del Sol",
     details: [
       { label: "INT", value: "878" },

@@ -25,7 +25,7 @@ export const property = {
   region: "Andalucía, Spain",
   locationLine: "Los Flamingos · Benahavís · Between Marbella and Estepona",
 
-  price: "€5,500,000",
+  price: "€6,500,000",
   priceQualifier: "Asking price",
 
   bedrooms: 5,

@@ -94,5 +94,21 @@ echo "restored from $BK"'
   header — rename replaced files rather than overwriting them.
 - **No FTP.** Releases go over SSH keys; the deploy deletes the site directory
   before extracting.
-- **The brochure is not part of this deploy** — it must be uploaded to the vault
-  listing separately.
+- **The downloadable PDF is not part of this deploy** — it is installed on the
+  vault instead. The client's unbranded window card
+  (`Villa-Palladio-Window-Card.pdf`, 3 × A4, sha256 `71e6970e…`) is what the
+  vault serves from `/properties/villa-palladio/brochure`:
+
+  ```bash
+  scp "Villa-Palladio-Window-Card.pdf" pvps:/root/villa-palladio-window-card.pdf
+  ssh pvps 'install -m 644 -o root -g root /root/villa-palladio-window-card.pdf \
+    /srv/propertyvault/storage/brochures/4/villa-palladio-window-card.pdf'
+  ```
+
+  then point `brochure_path` at it:
+
+  ```sql
+  UPDATE properties
+     SET brochure_path = 'brochures/4/villa-palladio-window-card.pdf'
+   WHERE id = 4;
+  ```

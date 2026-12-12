@@ -24,7 +24,7 @@ to a 1440×810 web cut (9.1 MB, CRF 26, faststart).
 | Fact | Value |
 |---|---|
 | Reference | VP-002 |
-| Price | €5,500,000 · Asking price |
+| Price | €6,500,000 · Asking price |
 | Bedrooms / bathrooms | 5 / 5, plus 3 guest toilets |
 | Built / plot | 878 m² (535 interior + 343 terraces) / 2,122 m² |
 | Orientation | Southwest — sea, golf and panoramic views |
@@ -37,9 +37,16 @@ to a 1440×810 web cut (9.1 MB, CRF 26, faststart).
 | `npm run dev` | Dev server on :4321 |
 | `npm run images` | Re-encode photography from `_source/photos` |
 | `npm run build` | Images + production build into `dist/` |
-| `npm run brochure` | Build `Villa-Palladio-Brochure.pdf` |
+| `npm run brochure` | Build `Villa-Palladio-Brochure.pdf` (internal leave-behind) |
 | `npm run listing` | Build `listing/import.json` for the property vault |
 | `npm run preview` | Serve `dist/` locally |
+
+## The downloadable PDF
+
+The vault download at `thepropertvault.com/properties/villa-palladio/brochure`
+serves the **client's unbranded window card** — `Villa-Palladio-Window-Card.pdf`,
+three A4 pages built for print. It supersedes the generated brochure above; see
+[DEPLOYMENT.md](DEPLOYMENT.md) for how it is installed.
 
 ## The film
 
