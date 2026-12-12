@@ -43,17 +43,23 @@ to a 1440×810 web cut (9.1 MB, CRF 26, faststart).
 
 ## The film
 
-`public/media/tour.mp4` exists for this listing, so the hero autoplays it on
-desktop (≥1024px) and the `/video/` page uses it instead of the stills
-sequence — both switch automatically on the file's presence. Remove the file and
-the stills sequence returns on the next build.
+The film file is named in `src/data/property.ts` as `filmFile` — currently
+`palladio-film-56s.mp4`. The hero autoplays it on desktop (≥1024px) and
+`/video/` uses it instead of the stills sequence; both check for the file at
+build time and fall back automatically.
 
-Re-cutting the video from the master:
+**Always give a new cut a new filename.** Assets carry a one-year `immutable`
+header and Cloudflare caches mp4 for four hours, so re-uploading over an
+existing name leaves visitors on the old film. Rename, update `filmFile`,
+rebuild.
+
+Max's master is 60 s and ends on a black "VILLA PALLADIO" end card, which looks
+broken in a looping hero — the web cut stops at 56 s, on footage:
 
 ```powershell
-node_modules\ffmpeg-static\ffmpeg.exe -i "_source\videos\PALLADIO_HD_UNBRANDED.mp4" `
+node_modules\ffmpeg-static\ffmpeg.exe -i "_source\videos\PALLADIO_HD_UNBRANDED.mp4" -t 56 `
   -vf "scale=1440:810:flags=lanczos" -c:v libx264 -preset slow -crf 26 `
-  -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart public\media\tour.mp4
+  -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart public\media\palladio-film-56s.mp4
 ```
 
 ## Known gaps

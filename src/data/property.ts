@@ -41,6 +41,9 @@ export const property = {
 
   heroSpecs: ["5 bedrooms", "5 bathrooms", "878 m² built", "2,122 m² plot"],
 
+  /** Unique filename — assets are cached immutably for a year, and Cloudflare caches mp4 for four hours, so a new cut must get a new name. */
+  filmFile: "palladio-film-56s.mp4",
+
   intro:
     "Villa Palladio is a five-bedroom family home on a 2,122 m² plot in Los Flamingos, Benahavís, with sea, golf and panoramic views. The house is built for easy day-to-day living as well as space. You drive into a three-car garage, with room for large vehicles, and walk straight through to the kitchen or the living room. It's a simple, practical layout that makes coming home easy.",
 

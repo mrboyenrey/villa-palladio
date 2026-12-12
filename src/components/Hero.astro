@@ -5,8 +5,9 @@ import { heroSlides, property, media, srcset } from "../data/property";
 
 const heroWidths = [640, 1280, 2000, 2560];
 
-/** The tour is an enhancement: only referenced once Max's footage is in place. */
-const hasFilm = existsSync(path.join(process.cwd(), "public", "media", "tour.mp4"));
+/** The tour is an enhancement: only referenced once the footage is in place. */
+const filmFile = path.join(process.cwd(), "public", "media", property.filmFile);
+const hasFilm = existsSync(filmFile);
 ---
 
 <section id="top" class="relative h-[100svh] min-h-[600px] w-full overflow-hidden bg-ink">
@@ -32,6 +33,7 @@ const hasFilm = existsSync(path.join(process.cwd(), "public", "media", "tour.mp4
       hasFilm && (
         <video
           id="hero-video"
+          data-src={`/media/${property.filmFile}`}
           class="hero-video absolute inset-0 h-full w-full object-cover"
           muted
           loop
@@ -188,7 +190,7 @@ const hasFilm = existsSync(path.join(process.cwd(), "public", "media", "tour.mp4
     video && window.innerWidth >= 1024 && !reduced && connection?.saveData !== true;
 
   if (allowVideo) {
-    video.src = "/media/tour.mp4";
+    video.src = video.dataset.src ?? "/media/tour.mp4";
     video.addEventListener(
       "canplay",
       () => {

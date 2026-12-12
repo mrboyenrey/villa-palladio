@@ -10,11 +10,11 @@ const title = `The Film — ${property.name} | ${property.development}, ${proper
 const description = `A short film of ${property.name}, a five-bedroom villa in ${property.development}, Benahavís.`;
 
 /**
- * Max's property video is still being edited. Drop it in at
- * public/media/tour.mp4 and this page switches to the film on the next build —
+ * The property video is looked up by name from the data file. Drop the file in at
+ * public/media/<filmFile> and this page switches to the film on the next build —
  * no template changes needed. Until then the stills sequence carries it.
  */
-const hasFilm = existsSync(path.join(process.cwd(), "public", "media", "tour.mp4"));
+const hasFilm = existsSync(path.join(process.cwd(), "public", "media", property.filmFile));
 
 const stills = filmStills.map((slug) => {
   const match = [...gallery, ...heroSlides].find((item) => item.slug === slug);
@@ -48,10 +48,10 @@ const stills = filmStills.map((slug) => {
                 width="1920"
                 height="1080"
               >
-                <source src="/media/tour.mp4" type="video/mp4" />
+                <source src={`/media/${property.filmFile}`} type="video/mp4" />
                 <p class="t-body-m">
                   Your browser cannot play this film.{" "}
-                  <a class="underline" href="/media/tour.mp4">
+                  <a class="underline" href={`/media/${property.filmFile}`}>
                     Download it instead
                   </a>.
                 </p>
