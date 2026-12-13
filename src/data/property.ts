@@ -15,6 +15,7 @@ export const site = {
 export const property = {
   name: "Villa Palladio",
   reference: "VP-002",
+  brochureFile: "brochure-4pp.pdf",
   schemaType: "House",
   propertyType: "Detached villa",
 
