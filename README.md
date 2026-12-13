@@ -51,9 +51,17 @@ three A4 pages built for print. It supersedes the generated brochure above; see
 ## The film
 
 The film file is named in `src/data/property.ts` as `filmFile` — currently
-`palladio-film-56s.mp4`. The hero autoplays it on desktop (≥1024px) and
-`/video/` uses it instead of the stills sequence; both check for the file at
-build time and fall back automatically.
+`palladio-film-56s.mp4`. Three surfaces play it, all through
+[`src/components/Film.astro`](src/components/Film.astro):
+
+| Surface | `preload` | Why |
+|---|---|---|
+| Main page, `#film` section | `none` | The cut is 9 MB; the poster shows immediately and nothing downloads until a visitor presses play. |
+| `/video/` | `metadata` | That page exists to play the film, so the duration and first frame are worth the request. |
+| Hero (≥1024px only) | the hero owns its own `<video>` | Autoplay, muted, no controls. |
+
+All three check for the file at build time and fall back to the stills sequence
+if it is missing, so the pages never break on a missing asset.
 
 **Always give a new cut a new filename.** Assets carry a one-year `immutable`
 header and Cloudflare caches mp4 for four hours, so re-uploading over an
