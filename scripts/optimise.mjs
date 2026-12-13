@@ -7,8 +7,8 @@ const OUT = path.join(process.cwd(), 'public', 'media');
 
 const WIDTHS = [640, 1280, 2000];
 const HERO_WIDTHS = [2560];
-const HERO_SLUGS = new Set(['pp010', 'pp004', 'pp006', 'pp008']);
-const OG_SLUG = 'pp010';
+const HERO_SLUGS = new Set(["pv001", "pv024", "pv028", "pv014"]);
+const OG_SLUG = 'pv001';
 
 const slugOf = (file) =>
   path.basename(file, path.extname(file)).split('_').pop().toLowerCase();

@@ -13,9 +13,9 @@ import path from "node:path";
 const root = process.cwd();
 const source = await readFile(path.join(root, "src", "data", "property.ts"), "utf8");
 
-const entry = /\{\s*category:\s*"[^"]+",\s*slug:\s*"(pp\d+)",\s*alt:\s*"([^"]+)"/g;
+const entry = /\{\s*category:\s*"[^"]+",\s*slug:\s*"([a-z]{2}\d+)",\s*alt:\s*"([^"]+)"/g;
 const gallery = [...source.matchAll(entry)].map(([, slug, alt]) => ({ slug, alt }));
-const cover = "pp010";
+const cover = "pv001";
 
 if (gallery.length === 0) {
   console.error("No gallery entries found in src/data/property.ts");
@@ -31,7 +31,7 @@ const payload = [
   {
     reference: "VP-002",
     title: "Villa Palladio",
-    slug: "",
+    slug: "villa-palladio",
     price: "6500000",
     location: "Los Flamingos · Benahavís · Costa del Sol",
     details: [

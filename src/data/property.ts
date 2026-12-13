@@ -1,7 +1,7 @@
 /**
  * Single source of truth for the Villa Palladio listing.
  * Copy is Max Bruhn's approved property description (December 2026 brief);
- * photography is the supplied 12-frame set, slugs pp001-pp012.
+ * photography is the supplied 63-frame set, slugs pv001-pv063.
  * Image slugs map to /public/media/<slug>-<width>.webp.
  */
 
@@ -96,51 +96,108 @@ export const amenities = [
 
 /** Hero slideshow — sequential, slow crossfade. */
 export const heroSlides = [
-  { slug: "pp010", alt: "Villa Palladio lit at dusk, with the pool in the foreground" },
-  { slug: "pp004", alt: "Living and dining room with sliding glass walls and sea views" },
-  { slug: "pp006", alt: "Kitchen with a timber island and bar seating" },
-  { slug: "pp008", alt: "Covered terrace and pool at sunset" },
+  { slug: "pv001", alt: "Villa Palladio lit at dusk, reflected in the pool" },
+  { slug: "pv024", alt: "Living room opening to the terrace, with dining beyond" },
+  { slug: "pv028", alt: "Kitchen with a timber island and dark stone worktop" },
+  { slug: "pv014", alt: "Covered terrace lounge with mountain and sea views" },
 ];
 
 export type GalleryCategory =
+  | "Pool & garden"
+  | "Terraces"
   | "Living & dining"
   | "Kitchen"
-  | "Bedrooms"
+  | "Bedrooms & dressing"
   | "Bathrooms"
-  | "Pool & terrace"
-  | "Garden & exterior";
+  | "Entrance & exterior"
+  | "Aerial";
 
 export const gallery: { category: GalleryCategory; slug: string; alt: string }[] = [
-  { category: "Living & dining", slug: "pp004", alt: "Living and dining room with sliding glass walls and sea views" },
-  { category: "Living & dining", slug: "pp005", alt: "Living room with arched timber niches and soft seating" },
-  { category: "Living & dining", slug: "pp002", alt: "Double-height entrance hall with the staircase and view through to the garden" },
+  { category: "Pool & garden", slug: "pv001", alt: "Villa Palladio lit at dusk, reflected in the pool" },
+  { category: "Pool & garden", slug: "pv002", alt: "The villa and pool at dusk, with loungers on the terrace" },
+  { category: "Pool & garden", slug: "pv003", alt: "Facade and pool at dusk under a deep blue sky" },
+  { category: "Pool & garden", slug: "pv004", alt: "The full facade and pool, framed by palms" },
+  { category: "Pool & garden", slug: "pv005", alt: "Pool and villa frontage in daylight" },
+  { category: "Pool & garden", slug: "pv006", alt: "Poolside with palms and the villa beyond" },
+  { category: "Pool & garden", slug: "pv007", alt: "The pool, lawn and villa against the hills" },
+  { category: "Pool & garden", slug: "pv008", alt: "Villa and pool at dusk under a violet sky" },
+  { category: "Pool & garden", slug: "pv009", alt: "Pool edge and palms at dusk" },
+  { category: "Pool & garden", slug: "pv010", alt: "Dusk reflection of the lit villa in the pool" },
+  { category: "Pool & garden", slug: "pv011", alt: "Whitewashed upper facade with a palm, above the pool" },
+  { category: "Pool & garden", slug: "pv012", alt: "External walkway looking out to the sea" },
 
-  { category: "Kitchen", slug: "pp006", alt: "Kitchen with a timber island and bar seating" },
+  { category: "Terraces", slug: "pv013", alt: "Covered lounge looking across the pool to the sea" },
+  { category: "Terraces", slug: "pv014", alt: "Covered terrace lounge with mountain and sea views" },
+  { category: "Terraces", slug: "pv015", alt: "Outdoor sofas and coffee table beside the pool" },
+  { category: "Terraces", slug: "pv016", alt: "Outdoor dining table under the pergola" },
+  { category: "Terraces", slug: "pv017", alt: "Covered terrace at dusk with lit steps to the lawn" },
+  { category: "Terraces", slug: "pv018", alt: "Terrace lounge at sunset" },
+  { category: "Terraces", slug: "pv019", alt: "Covered lounge at dusk" },
+  { category: "Terraces", slug: "pv020", alt: "Terrace at dusk with the interior glowing behind" },
+  { category: "Terraces", slug: "pv021", alt: "Covered gallery opening to the palms at dusk" },
+  { category: "Terraces", slug: "pv022", alt: "Balcony above the pool with sea views" },
+  { category: "Terraces", slug: "pv023", alt: "Terrace with a spiral staircase above the pool" },
 
-  { category: "Bedrooms", slug: "pp001", alt: "Principal bedroom opening onto its own terrace" },
+  { category: "Living & dining", slug: "pv024", alt: "Living room opening to the terrace, with dining beyond" },
+  { category: "Living & dining", slug: "pv025", alt: "Curved sofas and the dining table" },
+  { category: "Living & dining", slug: "pv026", alt: "Living room with arched lit niches" },
+  { category: "Living & dining", slug: "pv027", alt: "Dining table beneath pendant lights" },
 
-  { category: "Bathrooms", slug: "pp003", alt: "Bathroom with a freestanding tub and timber vanity" },
+  { category: "Kitchen", slug: "pv028", alt: "Kitchen with a timber island and dark stone worktop" },
+  { category: "Kitchen", slug: "pv029", alt: "Kitchen island with the dining room beyond" },
+  { category: "Kitchen", slug: "pv030", alt: "Kitchen island and bar seating" },
 
-  { category: "Pool & terrace", slug: "pp008", alt: "Covered terrace and pool at sunset" },
-  { category: "Pool & terrace", slug: "pp009", alt: "Pool and sun loungers with the villa behind" },
-  { category: "Pool & terrace", slug: "pp010", alt: "Villa Palladio lit at dusk, with the pool in the foreground" },
+  { category: "Bedrooms & dressing", slug: "pv031", alt: "Principal bedroom open to the sea" },
+  { category: "Bedrooms & dressing", slug: "pv032", alt: "Bedroom with its own terrace and sea views" },
+  { category: "Bedrooms & dressing", slug: "pv033", alt: "Vaulted bedroom with a terrace door" },
+  { category: "Bedrooms & dressing", slug: "pv034", alt: "Bedroom with sliding doors to the terrace" },
+  { category: "Bedrooms & dressing", slug: "pv035", alt: "Bedroom with fitted wardrobes and terrace access" },
+  { category: "Bedrooms & dressing", slug: "pv036", alt: "Bedroom with a dark timber wardrobe wall" },
+  { category: "Bedrooms & dressing", slug: "pv037", alt: "Bedroom with doors out to the terrace" },
+  { category: "Bedrooms & dressing", slug: "pv038", alt: "Bedroom opening through to the dressing area" },
+  { category: "Bedrooms & dressing", slug: "pv039", alt: "Dressing area with warm feature lighting" },
+  { category: "Bedrooms & dressing", slug: "pv040", alt: "Laundry room with washer and dryer" },
 
-  { category: "Garden & exterior", slug: "pp007", alt: "The entrance facade at dusk, seen across the front lawn" },
-  { category: "Garden & exterior", slug: "pp011", alt: "Three-car garage with cars parked under the timber pergola" },
-  { category: "Garden & exterior", slug: "pp012", alt: "Aerial view of the villa, pool and gardens against the hills" },
+  { category: "Bathrooms", slug: "pv041", alt: "Bathroom vanity beside a garden window" },
+  { category: "Bathrooms", slug: "pv042", alt: "Freestanding tub with a timber vanity" },
+  { category: "Bathrooms", slug: "pv043", alt: "Freestanding tub with brass fittings" },
+  { category: "Bathrooms", slug: "pv044", alt: "Bath set by the window with sea views" },
+  { category: "Bathrooms", slug: "pv045", alt: "Bath and walk-in shower, with the sea beyond" },
+  { category: "Bathrooms", slug: "pv046", alt: "Vanity and bath with a window to the garden" },
+  { category: "Bathrooms", slug: "pv047", alt: "Bath and vanity in warm evening light" },
+  { category: "Bathrooms", slug: "pv048", alt: "Timber vanity with a large mirror" },
+  { category: "Bathrooms", slug: "pv049", alt: "Dark timber vanity and dressing mirror" },
+
+  { category: "Entrance & exterior", slug: "pv050", alt: "Double-height entrance hall opening to the sea" },
+  { category: "Entrance & exterior", slug: "pv051", alt: "Entrance hall with the staircase and a view through" },
+  { category: "Entrance & exterior", slug: "pv052", alt: "The front facade and driveway in daylight" },
+  { category: "Entrance & exterior", slug: "pv053", alt: "The entrance facade at dusk, with lit steps" },
+  { category: "Entrance & exterior", slug: "pv054", alt: "Garage with cars parked inside" },
+
+  { category: "Aerial", slug: "pv055", alt: "Aerial view of the villa, pool and gardens" },
+  { category: "Aerial", slug: "pv056", alt: "Aerial view with the hills behind" },
+  { category: "Aerial", slug: "pv057", alt: "Aerial view at dusk, the villa lit" },
+  { category: "Aerial", slug: "pv058", alt: "Aerial view at dusk over the garden and pool" },
+  { category: "Aerial", slug: "pv059", alt: "Top-down view of the villa, pool and plot" },
+  { category: "Aerial", slug: "pv060", alt: "Top-down view showing the pool and landscaping" },
+  { category: "Aerial", slug: "pv061", alt: "Top-down view of the roof, pool and garden" },
+  { category: "Aerial", slug: "pv062", alt: "Aerial view at dusk of the villa in its neighbourhood" },
+  { category: "Aerial", slug: "pv063", alt: "High aerial view of the whole plot at dusk" },
 ];
 
 export const categories: GalleryCategory[] = [
+  "Pool & garden",
+  "Terraces",
   "Living & dining",
   "Kitchen",
-  "Bedrooms",
+  "Bedrooms & dressing",
   "Bathrooms",
-  "Pool & terrace",
-  "Garden & exterior",
+  "Entrance & exterior",
+  "Aerial",
 ];
 
 /** Stills used by the film page if the video is ever removed. */
-export const filmStills = ["pp010", "pp004", "pp006", "pp008", "pp001", "pp009", "pp012"];
+export const filmStills = ["pv001", "pv024", "pv028", "pv014", "pv031", "pv013", "pv055"];
 
 /** Max's floor plans have not been delivered yet — the section shows a note instead. */
 export const floorPlans: { label: string; slug: string; alt: string }[] = [];

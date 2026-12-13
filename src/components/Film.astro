@@ -2,7 +2,6 @@
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { property, media, srcset, filmStills, heroSlides, gallery } from "../data/property";
-
 interface Props {
   /**
    * "none" keeps the film off the network until the visitor presses play, which
@@ -36,7 +35,7 @@ const stills = filmStills.map((slug) => {
         controls
         playsinline
         preload={preload}
-        poster={media("pp010", 2000)}
+        poster={media(heroSlides[0].slug, 2000)}
         width="1920"
         height="1080"
       >

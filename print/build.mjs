@@ -31,18 +31,20 @@ if (!CHROME) {
 
 // slug -> [width, jpeg quality, source width]
 const IMAGES = {
-  pp010: [1600, 84], // cover
-  pp009: [1400, 82], // page 2 band
-  pp011: [1200, 82], // page 3 band
-  pp007: [1400, 82], // page 5 band
-  pp008: [1200, 82], // page 6 endband
-  pp004: [800, 80],
-  pp006: [800, 80],
-  pp001: [800, 80],
-  pp003: [800, 80],
-  pp005: [800, 80],
-  pp012: [800, 80],
-  pp002: [800, 80],
+  pv001: [1600, 84], // cover
+  pv004: [1400, 82], // page 2 band
+  pv054: [1200, 82], // page 3 band
+  pv052: [1400, 82], // page 5 band
+  pv018: [1200, 82], // page 6 endband
+  pv024: [800, 80],
+  pv028: [800, 80],
+  pv031: [800, 80],
+  pv042: [800, 80],
+  pv026: [800, 80],
+  pv050: [800, 80],
+  pv056: [800, 80],
+  pv055: [800, 80],
+  pv053: [800, 80],
 };
 
 await mkdir(OUT, { recursive: true });

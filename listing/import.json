@@ -2,7 +2,7 @@
   {
     "reference": "VP-002",
     "title": "Villa Palladio",
-    "slug": "",
+    "slug": "villa-palladio",
     "price": "6500000",
     "location": "Los Flamingos · Benahavís · Costa del Sol",
     "details": [
@@ -24,110 +24,569 @@
     "tag": "",
     "gallery": [
       {
-        "full": "https://villa-palladio.com/media/pp010-2000.webp",
-        "alt": "Villa Palladio lit at dusk, with the pool in the foreground",
+        "full": "https://villa-palladio.com/media/pv001-2000.webp",
+        "alt": "Villa Palladio lit at dusk, reflected in the pool",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp010-640.webp"
+            "url": "https://villa-palladio.com/media/pv001-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp004-2000.webp",
-        "alt": "Living and dining room with sliding glass walls and sea views",
+        "full": "https://villa-palladio.com/media/pv002-2000.webp",
+        "alt": "The villa and pool at dusk, with loungers on the terrace",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp004-640.webp"
+            "url": "https://villa-palladio.com/media/pv002-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp005-2000.webp",
-        "alt": "Living room with arched timber niches and soft seating",
+        "full": "https://villa-palladio.com/media/pv003-2000.webp",
+        "alt": "Facade and pool at dusk under a deep blue sky",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp005-640.webp"
+            "url": "https://villa-palladio.com/media/pv003-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp002-2000.webp",
-        "alt": "Double-height entrance hall with the staircase and view through to the garden",
+        "full": "https://villa-palladio.com/media/pv004-2000.webp",
+        "alt": "The full facade and pool, framed by palms",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp002-640.webp"
+            "url": "https://villa-palladio.com/media/pv004-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp006-2000.webp",
-        "alt": "Kitchen with a timber island and bar seating",
+        "full": "https://villa-palladio.com/media/pv005-2000.webp",
+        "alt": "Pool and villa frontage in daylight",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp006-640.webp"
+            "url": "https://villa-palladio.com/media/pv005-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp001-2000.webp",
-        "alt": "Principal bedroom opening onto its own terrace",
+        "full": "https://villa-palladio.com/media/pv006-2000.webp",
+        "alt": "Poolside with palms and the villa beyond",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp001-640.webp"
+            "url": "https://villa-palladio.com/media/pv006-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp003-2000.webp",
-        "alt": "Bathroom with a freestanding tub and timber vanity",
+        "full": "https://villa-palladio.com/media/pv007-2000.webp",
+        "alt": "The pool, lawn and villa against the hills",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp003-640.webp"
+            "url": "https://villa-palladio.com/media/pv007-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp008-2000.webp",
-        "alt": "Covered terrace and pool at sunset",
+        "full": "https://villa-palladio.com/media/pv008-2000.webp",
+        "alt": "Villa and pool at dusk under a violet sky",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp008-640.webp"
+            "url": "https://villa-palladio.com/media/pv008-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp009-2000.webp",
-        "alt": "Pool and sun loungers with the villa behind",
+        "full": "https://villa-palladio.com/media/pv009-2000.webp",
+        "alt": "Pool edge and palms at dusk",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp009-640.webp"
+            "url": "https://villa-palladio.com/media/pv009-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp007-2000.webp",
-        "alt": "The entrance facade at dusk, seen across the front lawn",
+        "full": "https://villa-palladio.com/media/pv010-2000.webp",
+        "alt": "Dusk reflection of the lit villa in the pool",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp007-640.webp"
+            "url": "https://villa-palladio.com/media/pv010-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp011-2000.webp",
-        "alt": "Three-car garage with cars parked under the timber pergola",
+        "full": "https://villa-palladio.com/media/pv011-2000.webp",
+        "alt": "Whitewashed upper facade with a palm, above the pool",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp011-640.webp"
+            "url": "https://villa-palladio.com/media/pv011-640.webp"
           }
         }
       },
       {
-        "full": "https://villa-palladio.com/media/pp012-2000.webp",
-        "alt": "Aerial view of the villa, pool and gardens against the hills",
+        "full": "https://villa-palladio.com/media/pv012-2000.webp",
+        "alt": "External walkway looking out to the sea",
         "variants": {
           "small": {
-            "url": "https://villa-palladio.com/media/pp012-640.webp"
+            "url": "https://villa-palladio.com/media/pv012-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv013-2000.webp",
+        "alt": "Covered lounge looking across the pool to the sea",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv013-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv014-2000.webp",
+        "alt": "Covered terrace lounge with mountain and sea views",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv014-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv015-2000.webp",
+        "alt": "Outdoor sofas and coffee table beside the pool",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv015-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv016-2000.webp",
+        "alt": "Outdoor dining table under the pergola",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv016-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv017-2000.webp",
+        "alt": "Covered terrace at dusk with lit steps to the lawn",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv017-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv018-2000.webp",
+        "alt": "Terrace lounge at sunset",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv018-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv019-2000.webp",
+        "alt": "Covered lounge at dusk",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv019-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv020-2000.webp",
+        "alt": "Terrace at dusk with the interior glowing behind",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv020-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv021-2000.webp",
+        "alt": "Covered gallery opening to the palms at dusk",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv021-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv022-2000.webp",
+        "alt": "Balcony above the pool with sea views",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv022-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv023-2000.webp",
+        "alt": "Terrace with a spiral staircase above the pool",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv023-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv024-2000.webp",
+        "alt": "Living room opening to the terrace, with dining beyond",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv024-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv025-2000.webp",
+        "alt": "Curved sofas and the dining table",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv025-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv026-2000.webp",
+        "alt": "Living room with arched lit niches",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv026-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv027-2000.webp",
+        "alt": "Dining table beneath pendant lights",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv027-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv028-2000.webp",
+        "alt": "Kitchen with a timber island and dark stone worktop",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv028-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv029-2000.webp",
+        "alt": "Kitchen island with the dining room beyond",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv029-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv030-2000.webp",
+        "alt": "Kitchen island and bar seating",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv030-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv031-2000.webp",
+        "alt": "Principal bedroom open to the sea",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv031-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv032-2000.webp",
+        "alt": "Bedroom with its own terrace and sea views",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv032-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv033-2000.webp",
+        "alt": "Vaulted bedroom with a terrace door",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv033-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv034-2000.webp",
+        "alt": "Bedroom with sliding doors to the terrace",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv034-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv035-2000.webp",
+        "alt": "Bedroom with fitted wardrobes and terrace access",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv035-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv036-2000.webp",
+        "alt": "Bedroom with a dark timber wardrobe wall",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv036-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv037-2000.webp",
+        "alt": "Bedroom with doors out to the terrace",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv037-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv038-2000.webp",
+        "alt": "Bedroom opening through to the dressing area",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv038-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv039-2000.webp",
+        "alt": "Dressing area with warm feature lighting",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv039-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv040-2000.webp",
+        "alt": "Laundry room with washer and dryer",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv040-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv041-2000.webp",
+        "alt": "Bathroom vanity beside a garden window",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv041-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv042-2000.webp",
+        "alt": "Freestanding tub with a timber vanity",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv042-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv043-2000.webp",
+        "alt": "Freestanding tub with brass fittings",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv043-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv044-2000.webp",
+        "alt": "Bath set by the window with sea views",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv044-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv045-2000.webp",
+        "alt": "Bath and walk-in shower, with the sea beyond",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv045-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv046-2000.webp",
+        "alt": "Vanity and bath with a window to the garden",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv046-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv047-2000.webp",
+        "alt": "Bath and vanity in warm evening light",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv047-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv048-2000.webp",
+        "alt": "Timber vanity with a large mirror",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv048-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv049-2000.webp",
+        "alt": "Dark timber vanity and dressing mirror",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv049-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv050-2000.webp",
+        "alt": "Double-height entrance hall opening to the sea",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv050-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv051-2000.webp",
+        "alt": "Entrance hall with the staircase and a view through",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv051-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv052-2000.webp",
+        "alt": "The front facade and driveway in daylight",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv052-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv053-2000.webp",
+        "alt": "The entrance facade at dusk, with lit steps",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv053-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv054-2000.webp",
+        "alt": "Garage with cars parked inside",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv054-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv055-2000.webp",
+        "alt": "Aerial view of the villa, pool and gardens",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv055-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv056-2000.webp",
+        "alt": "Aerial view with the hills behind",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv056-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv057-2000.webp",
+        "alt": "Aerial view at dusk, the villa lit",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv057-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv058-2000.webp",
+        "alt": "Aerial view at dusk over the garden and pool",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv058-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv059-2000.webp",
+        "alt": "Top-down view of the villa, pool and plot",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv059-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv060-2000.webp",
+        "alt": "Top-down view showing the pool and landscaping",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv060-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv061-2000.webp",
+        "alt": "Top-down view of the roof, pool and garden",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv061-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv062-2000.webp",
+        "alt": "Aerial view at dusk of the villa in its neighbourhood",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv062-640.webp"
+          }
+        }
+      },
+      {
+        "full": "https://villa-palladio.com/media/pv063-2000.webp",
+        "alt": "High aerial view of the whole plot at dusk",
+        "variants": {
+          "small": {
+            "url": "https://villa-palladio.com/media/pv063-640.webp"
           }
         }
       }
