@@ -4,7 +4,7 @@ Static site, served by the Caddy container on the PropertyVault VPS.
 
 > **Status:** the domain has **no DNS record yet**. The build is uploaded to the
 > origin and the Caddy block is in place, but nothing is reachable until
-> Cloudflare points `@` and `www` at `168.231.115.19` (proxied) and Caddy can
+> Cloudflare points `@` and `www` at `<your-server-ip>` (proxied) and Caddy can
 > complete its ACME challenge. **Add the records, then restart Caddy.**
 
 ## Where things live
@@ -17,7 +17,7 @@ Static site, served by the Caddy container on the PropertyVault VPS.
 | Mount inside Caddy | `/srv/sites/villa-palladio.com` (read-only) |
 | Caddy config | `/srv/propertyvault/docker/caddy/Caddyfile` |
 | Backups | `/root/propertyvault-backup/` |
-| SSH alias | `pvps` → `root@168.231.115.19` |
+| SSH alias | `pvps` → `root@<your-server-ip>` (alias kept in your local `~/.ssh/config`) |
 
 ## Build
 
@@ -33,7 +33,7 @@ Both are git-ignored.
 ## First release
 
 1. **DNS** — at the registrar: nameservers → Cloudflare. Then `A @` and
-   `A www` → `168.231.115.19`, both proxied.
+   `A www` → `<your-server-ip>`, both proxied.
 2. **Origin directory** — `mkdir -p /srv/propertyvault/sites/villa-palladio.com`
 3. **Caddy block** — already appended, mirroring penthousehibiscus.com.
 4. **Restart** — `docker restart propertyvault_caddy` to pick up the block and
