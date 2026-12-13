@@ -5,6 +5,7 @@
   "private": true,
   "scripts": {
     "images": "node scripts/optimise.mjs",
+    "photos:restore": "node scripts/restore-photos.mjs",
     "plans": "node scripts/make-plans.mjs",
     "listing": "node scripts/vault-listing.mjs",
     "brochure": "node print/build.mjs",

@@ -1,0 +1,451 @@
+{
+ "source": {
+  "file": "updatedimages.zip",
+  "bytes": 1322556852,
+  "sha256": "cbd9257ce12ed74e930c38a10e90e5e985d2cbe1df401e83c93b200d674dbe0a",
+  "contents": "JPEG Final/ -- 63 JPEGs as supplied by Max (13 December 2026)"
+ },
+ "photos": [
+  {
+   "slug": "pv001",
+   "file": "pv001.jpg",
+   "original": "spca_visual_marbella_V9A9852.jpg",
+   "sha256": "77695b13073c20c790ba7232f27d72145efb19c6cffae76f0378909dabb36182",
+   "bytes": 21599175
+  },
+  {
+   "slug": "pv002",
+   "file": "pv002.jpg",
+   "original": "spca_visual_marbella_V9A9807.jpg",
+   "sha256": "4a2aca53a7d7fe24cc3920c1ae90197100e139f89a5d6c0473c34f5c341dd9c2",
+   "bytes": 21049947
+  },
+  {
+   "slug": "pv003",
+   "file": "pv003.jpg",
+   "original": "spca_visual_marbella_V9A9816.jpg",
+   "sha256": "31a6f79b454a1de38981d2bb8f67b317a9ef3e589fe6c154d35bc64c0ea5ec7a",
+   "bytes": 21599455
+  },
+  {
+   "slug": "pv004",
+   "file": "pv004.jpg",
+   "original": "spca_visual_marbella_V9A9082.jpg",
+   "sha256": "3e04879968fa56100b36c85752c4719a40e3c7e91843d81ff2b0e44a64ae7d37",
+   "bytes": 18805070
+  },
+  {
+   "slug": "pv005",
+   "file": "pv005.jpg",
+   "original": "spca_visual_marbella_V9A9073.jpg",
+   "sha256": "46a54db31fde6281bba6eea4aae0f157a0167e014d42eb1fe1c514cd8dfac5fa",
+   "bytes": 21633503
+  },
+  {
+   "slug": "pv006",
+   "file": "pv006.jpg",
+   "original": "spca_visual_marbella_V9A9055.jpg",
+   "sha256": "d8de756a42cdb417d6140b8c835870d782511948a74518afb0ee5adbb3aa1d77",
+   "bytes": 22957759
+  },
+  {
+   "slug": "pv007",
+   "file": "pv007.jpg",
+   "original": "spca_visual_marbella_V9A9043.jpg",
+   "sha256": "bfad9576aeb47e637f37e53449e929a64134ad6712bc52ddb2d6c4397850e820",
+   "bytes": 20682584
+  },
+  {
+   "slug": "pv008",
+   "file": "pv008.jpg",
+   "original": "spca_visual_marbella_V9A9837.jpg",
+   "sha256": "fdbefcc95aa2559f1e48635a6230a7cd7c88c1b558e8484213c97a36880c4ab3",
+   "bytes": 22558419
+  },
+  {
+   "slug": "pv009",
+   "file": "pv009.jpg",
+   "original": "spca_visual_marbella_V9A9795.jpg",
+   "sha256": "d30bb1c698217c2ee511450f2ee1910c16361ad6dd96c71b1fd270a3430995bc",
+   "bytes": 19965651
+  },
+  {
+   "slug": "pv010",
+   "file": "pv010.jpg",
+   "original": "spca_visual_marbella_V9A9676.jpg",
+   "sha256": "14a8c3105fb14075b450a1b76a986d18af696622f0b82702ac6e95653222c6a3",
+   "bytes": 16990986
+  },
+  {
+   "slug": "pv011",
+   "file": "pv011.jpg",
+   "original": "spca_visual_marbella_V9A8810.jpg",
+   "sha256": "367a86295c47fefe2c9873cb4354b8587f0b7d468e22da58702bf9966fc2838f",
+   "bytes": 17994953
+  },
+  {
+   "slug": "pv012",
+   "file": "pv012.jpg",
+   "original": "spca_visual_marbella_V9A8801.jpg",
+   "sha256": "93fe18f92e39bb31e472881cf79e891ae9f8c2ba49377b513d354cf379755c08",
+   "bytes": 16322917
+  },
+  {
+   "slug": "pv013",
+   "file": "pv013.jpg",
+   "original": "spca_visual_marbella_V9A9010.jpg",
+   "sha256": "b96a95e205b30242e73fb61af01fbdaa52696fd52435d28ea21b7e0e7bf8b9e5",
+   "bytes": 17287343
+  },
+  {
+   "slug": "pv014",
+   "file": "pv014.jpg",
+   "original": "spca_visual_marbella_V9A9001.jpg",
+   "sha256": "c8da218ba76de28c0c0189147b9649243129c383c6fdd76df95e07882c42375d",
+   "bytes": 16460543
+  },
+  {
+   "slug": "pv015",
+   "file": "pv015.jpg",
+   "original": "spca_visual_marbella_V9A9031.jpg",
+   "sha256": "68106e64a0d506170a2ad7cf45589967dea8b9158128ef46ad0fc8bd894fea8c",
+   "bytes": 17021797
+  },
+  {
+   "slug": "pv016",
+   "file": "pv016.jpg",
+   "original": "spca_visual_marbella_V9A9022.jpg",
+   "sha256": "dd4735eac8b91148a0e9d91dac5fa88f766013038576a1dac3f85973e9ad6126",
+   "bytes": 20277089
+  },
+  {
+   "slug": "pv017",
+   "file": "pv017.jpg",
+   "original": "spca_visual_marbella_V9A9865.jpg",
+   "sha256": "e648a762bc929ea0fd5e00941da7cc64a09095d2307f42f81747ad5966ff081c",
+   "bytes": 20379324
+  },
+  {
+   "slug": "pv018",
+   "file": "pv018.jpg",
+   "original": "spca_visual_marbella_V9A9717.jpg",
+   "sha256": "a1d3c4cab8495fdb52f6e811ea2e740a9dc771546bd69728fdb330cf2f8aef46",
+   "bytes": 20510441
+  },
+  {
+   "slug": "pv019",
+   "file": "pv019.jpg",
+   "original": "spca_visual_marbella_V9A9776.jpg",
+   "sha256": "6f2d6c5bdad4f2c617342165484c6e2b79c1c6de36d01fcb91aea24b606d355d",
+   "bytes": 20401967
+  },
+  {
+   "slug": "pv020",
+   "file": "pv020.jpg",
+   "original": "spca_visual_marbella_V9A9783.jpg",
+   "sha256": "c9bcbf81b9ba96c5bd26ee5d9562e2ed28274476a116d38702124f49d43ce233",
+   "bytes": 20423370
+  },
+  {
+   "slug": "pv021",
+   "file": "pv021.jpg",
+   "original": "spca_visual_marbella_V9A9667.jpg",
+   "sha256": "6d73ac8a0b8308a96c66354d3a4ea66b53862603deb11cba7ff28525aa6e6b08",
+   "bytes": 16755962
+  },
+  {
+   "slug": "pv022",
+   "file": "pv022.jpg",
+   "original": "spca_visual_marbella_V9A8544.jpg",
+   "sha256": "6cef70b1c06e2505c6431b1013a2051cac0363dbd39b454573a23fea12599b9a",
+   "bytes": 20320925
+  },
+  {
+   "slug": "pv023",
+   "file": "pv023.jpg",
+   "original": "spca_visual_marbella_V9A8553.jpg",
+   "sha256": "428fead60a5b45037a8ed9a639ee6ef292a8d60383bfe931b9807218e290761a",
+   "bytes": 19552648
+  },
+  {
+   "slug": "pv024",
+   "file": "pv024.jpg",
+   "original": "spca_visual_marbella_V9A9180.jpg",
+   "sha256": "97686d054a4b6b3f49f73a5aac66b53fd34ba578641ace608951eb09637472ac",
+   "bytes": 15621301
+  },
+  {
+   "slug": "pv025",
+   "file": "pv025.jpg",
+   "original": "spca_visual_marbella_V9A9195.jpg",
+   "sha256": "3e1af362ae40590ed4684cdd5115e68ded233193e9f650ae5e1be1a45dfe9bc6",
+   "bytes": 14913797
+  },
+  {
+   "slug": "pv026",
+   "file": "pv026.jpg",
+   "original": "spca_visual_marbella_V9A9361.jpg",
+   "sha256": "00844a0af25d01ea25265fa7c9be5be5d5672395e66e6e26fc8da18985eac4cb",
+   "bytes": 15867121
+  },
+  {
+   "slug": "pv027",
+   "file": "pv027.jpg",
+   "original": "spca_visual_marbella_V9A9330.jpg",
+   "sha256": "c2f6cfbfaf84a03c7f39f8e945ee807b6ba8e4649fe1ed8367a6c7bf8cf46245",
+   "bytes": 15105825
+  },
+  {
+   "slug": "pv028",
+   "file": "pv028.jpg",
+   "original": "spca_visual_marbella_V9A9400.jpg",
+   "sha256": "c63abd21415cbc6f4b53d2dcc5bc2abef4d8e1af542ce898da7be7b9f0192c13",
+   "bytes": 15032717
+  },
+  {
+   "slug": "pv029",
+   "file": "pv029.jpg",
+   "original": "spca_visual_marbella_V9A9611.jpg",
+   "sha256": "03dbbf769cda49d1676c0fff991d340cc631e7c7c86bf0aacd1591e0a3b69058",
+   "bytes": 14604170
+  },
+  {
+   "slug": "pv030",
+   "file": "pv030.jpg",
+   "original": "spca_visual_marbella_V9A9525.jpg",
+   "sha256": "f399fd31217105766d0424247a9082697ebfc43fdbb3fdd1572bb3f162e2257f",
+   "bytes": 15009001
+  },
+  {
+   "slug": "pv031",
+   "file": "pv031.jpg",
+   "original": "spca_visual_marbella_V9A8483.jpg",
+   "sha256": "9ae64baf13b8b8cb4114b784fc0d9d3622d3c98d25c1ea18775e61bedc99cd60",
+   "bytes": 16228410
+  },
+  {
+   "slug": "pv032",
+   "file": "pv032.jpg",
+   "original": "spca_visual_marbella_V9A8723.jpg",
+   "sha256": "cc47ebb34049831afee460f5b03b63260eee5dfe61049e844183cf1b32c3d050",
+   "bytes": 15937557
+  },
+  {
+   "slug": "pv033",
+   "file": "pv033.jpg",
+   "original": "spca_visual_marbella_V9A8688.jpg",
+   "sha256": "4e4f81add626b2b1b35f3c98ab080c6b4ecd289f0847f9b523473c146c833e26",
+   "bytes": 16185975
+  },
+  {
+   "slug": "pv034",
+   "file": "pv034.jpg",
+   "original": "spca_visual_marbella_V9A8867.jpg",
+   "sha256": "9209789774a7384a2c2c2baf53f59f6196c4fbcfee0f954813a4e2da844a8953",
+   "bytes": 14970471
+  },
+  {
+   "slug": "pv035",
+   "file": "pv035.jpg",
+   "original": "spca_visual_marbella_V9A8783.jpg",
+   "sha256": "e65ac8289de0021bfb05da7763bed51b0ca0584b0821cc96c3c367e89f4d6ae7",
+   "bytes": 14507619
+  },
+  {
+   "slug": "pv036",
+   "file": "pv036.jpg",
+   "original": "spca_visual_marbella_V9A8743.jpg",
+   "sha256": "c9f202eab97d1422d04f0085e4d30b53e5d24f01b6c37ddb0409b956b81c2cfc",
+   "bytes": 14840218
+  },
+  {
+   "slug": "pv037",
+   "file": "pv037.jpg",
+   "original": "spca_visual_marbella_V9A8503.jpg",
+   "sha256": "20aa33150bc3e0860bc13a613861426a90058205da7d062c15ddee71b018eb60",
+   "bytes": 14951024
+  },
+  {
+   "slug": "pv038",
+   "file": "pv038.jpg",
+   "original": "spca_visual_marbella_V9A8523.jpg",
+   "sha256": "d9bdd45fc9646c583c4e5ad90ea37e3ece1468a8aaca15622876eda55ecc320d",
+   "bytes": 14149302
+  },
+  {
+   "slug": "pv039",
+   "file": "pv039.jpg",
+   "original": "spca_visual_marbella_V9A8888.jpg",
+   "sha256": "1ab8836dca985b4fb4b7c0ded29de320de461610fe29d3a3780bc79cbfb9689d",
+   "bytes": 14773910
+  },
+  {
+   "slug": "pv040",
+   "file": "pv040.jpg",
+   "original": "spca_visual_marbella_V9A9655.jpg",
+   "sha256": "8746eb044b178f8f564ddbe1d4edd39bbf34ffd0c0a8a72f90e4577736099385",
+   "bytes": 19471146
+  },
+  {
+   "slug": "pv041",
+   "file": "pv041.jpg",
+   "original": "spca_visual_marbella_V9A8454.jpg",
+   "sha256": "5472b9b61604ca16b2af63d313179e987c9471926e06f3ec6bc256474692da08",
+   "bytes": 16644252
+  },
+  {
+   "slug": "pv042",
+   "file": "pv042.jpg",
+   "original": "spca_visual_marbella_V9A8952.jpg",
+   "sha256": "167e385376508058b36cfef732f0bab47de7454b6487180eaf12ca0e43e230d1",
+   "bytes": 13826248
+  },
+  {
+   "slug": "pv043",
+   "file": "pv043.jpg",
+   "original": "spca_visual_marbella_V9A8977.jpg",
+   "sha256": "db23c429e4936ccf96470099aab2acc8ac045147d72b203142a9bf66b15f4a1e",
+   "bytes": 14989161
+  },
+  {
+   "slug": "pv044",
+   "file": "pv044.jpg",
+   "original": "spca_visual_marbella_V9A8613.jpg",
+   "sha256": "da84dea539ba369de8c2e6d67d24246191d734665c903302d0ca960e8583f2d7",
+   "bytes": 15435189
+  },
+  {
+   "slug": "pv045",
+   "file": "pv045.jpg",
+   "original": "spca_visual_marbella_V9A8628.jpg",
+   "sha256": "541c818437d51d4525653ea10ce0fac85dbbeffbf7f664402ca5c8eba706116e",
+   "bytes": 14824686
+  },
+  {
+   "slug": "pv046",
+   "file": "pv046.jpg",
+   "original": "spca_visual_marbella_V9A8394.jpg",
+   "sha256": "a4aa3f5c3045af05bdfcd50cfd4e781d08411f4342ed2f9cc88acd54ff84d213",
+   "bytes": 15749907
+  },
+  {
+   "slug": "pv047",
+   "file": "pv047.jpg",
+   "original": "spca_visual_marbella_V9A8414.jpg",
+   "sha256": "d5244c18434ab8a26d6f5def61e20b61e7f7b488b460b8a912511d3e5bdd8f26",
+   "bytes": 16026985
+  },
+  {
+   "slug": "pv048",
+   "file": "pv048.jpg",
+   "original": "spca_visual_marbella_V9A8574.jpg",
+   "sha256": "22d636bb05024f07e20c5ce20d66bd90744b678e6bb267c4596b8cccac68bd33",
+   "bytes": 14528910
+  },
+  {
+   "slug": "pv049",
+   "file": "pv049.jpg",
+   "original": "spca_visual_marbella_V9A8663.jpg",
+   "sha256": "ebc8e01f7541c0178ba3d1c22f85b8eac3283d98d6dc25fdfe827c85a06bd356",
+   "bytes": 13730579
+  },
+  {
+   "slug": "pv050",
+   "file": "pv050.jpg",
+   "original": "spca_visual_marbella_V9A8843.jpg",
+   "sha256": "6c85623323050709e160e7c7e1f8e00dd5c1594ee7128589937e202484e59d9d",
+   "bytes": 13394234
+  },
+  {
+   "slug": "pv051",
+   "file": "pv051.jpg",
+   "original": "spca_visual_marbella_V9A8823.jpg",
+   "sha256": "eb6807c4f326d69e9652f51423e3009fd33d02e9069a303c2c8822d423bf85f9",
+   "bytes": 14098827
+  },
+  {
+   "slug": "pv052",
+   "file": "pv052.jpg",
+   "original": "spca_visual_marbella_V9A8384.jpg",
+   "sha256": "6dcb1765f0e0c57134597cab107b539daf056190d38f8610bf3a817c2f93a235",
+   "bytes": 21382952
+  },
+  {
+   "slug": "pv053",
+   "file": "pv053.jpg",
+   "original": "spca_visual_marbella_V9A9752.jpg",
+   "sha256": "14948cb5c69f0ba69e81e82c347f8a788b12ece37687883b7e1b10604839efcb",
+   "bytes": 22510588
+  },
+  {
+   "slug": "pv054",
+   "file": "pv054.jpg",
+   "original": "spca_visual_marbella_V9A9896.jpg",
+   "sha256": "6e95401fc2a47257ba01f7fc5085f66e1885e4d66662b47120a5de5f19c1fee4",
+   "bytes": 25557797
+  },
+  {
+   "slug": "pv055",
+   "file": "pv055.jpg",
+   "original": "spca_visual_marbellaDJI_0091.jpg",
+   "sha256": "68e739f87155a0d19ef2bb4d37837cd46e11602633f98fc3c7a8bdc3961b6206",
+   "bytes": 46263991
+  },
+  {
+   "slug": "pv056",
+   "file": "pv056.jpg",
+   "original": "spca_visual_marbellaDJI_0090.jpg",
+   "sha256": "0b2497e35bf4263bf7888fcad2388371a0cea67e85af1d95d49ca54993623569",
+   "bytes": 46267293
+  },
+  {
+   "slug": "pv057",
+   "file": "pv057.jpg",
+   "original": "spca_visual_marbellaDJI_0105.jpg",
+   "sha256": "594452a11f65e84851b69099af79ea89402ab128be3f2dd4200cebadc6bf5933",
+   "bytes": 47586160
+  },
+  {
+   "slug": "pv058",
+   "file": "pv058.jpg",
+   "original": "spca_visual_marbellaDJI_0102.jpg",
+   "sha256": "f6bea260e2db3a669765c1b2a1a623070673db19d4f5fa5f52ab8bf2aa9915fb",
+   "bytes": 51895451
+  },
+  {
+   "slug": "pv059",
+   "file": "pv059.jpg",
+   "original": "spca_visual_marbellaDJI_0080.jpg",
+   "sha256": "db56ef4ce887429a36e4e0599f15aab3a437efe279cb96f70ffa3806bef7dff6",
+   "bytes": 47869078
+  },
+  {
+   "slug": "pv060",
+   "file": "pv060.jpg",
+   "original": "spca_visual_marbellaDJI_0079.jpg",
+   "sha256": "6e179d5fa4dbd89c7bfce1a4c5d416d31a701d562bebc781f48fa8943ff235c4",
+   "bytes": 36520647
+  },
+  {
+   "slug": "pv061",
+   "file": "pv061.jpg",
+   "original": "spca_visual_marbellaDJI_0082.jpg",
+   "sha256": "7f50727828da5c243a240d07ce4bca910e07734df1eaccbb467fa1188409595b",
+   "bytes": 37005265
+  },
+  {
+   "slug": "pv062",
+   "file": "pv062.jpg",
+   "original": "spca_visual_marbellaDJI_0113.jpg",
+   "sha256": "0ef637d62ff3b1119ffac64062804441a0721bf1103e1c5cb447d092374dd075",
+   "bytes": 51395214
+  },
+  {
+   "slug": "pv063",
+   "file": "pv063.jpg",
+   "original": "spca_visual_marbellaDJI_0123.jpg",
+   "sha256": "c4b37629276eca02abbbe8f1f62f18314c0c614804f0d1e023e5d9f49053116d",
+   "bytes": 11112333
+  }
+ ]
+}

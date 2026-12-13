@@ -15,9 +15,9 @@ Astro (static) + Tailwind CSS v4 + `sharp` for images, `ffmpeg-static` for video
 ## Content
 
 Copy is Max Bruhn's approved property description (December 2026 brief).
-Photography is the supplied 12-frame set, encoded to WebP at 640/1280/2000
-(plus 2560 for the four hero shots). The film is Max's 4K/HD master, transcoded
-to a 1440×810 web cut (9.1 MB, CRF 26, faststart).
+Photography is the supplied 63-frame set from `updatedimages.zip`, encoded to
+WebP at 640/1280/2000 (plus 2560 for the four hero shots). The film is Max's
+4K/HD master, transcoded to a 1440×810 web cut (9.1 MB, CRF 26, faststart).
 
 **All listing data lives in one file:** [`src/data/property.ts`](src/data/property.ts).
 
@@ -36,10 +36,42 @@ to a 1440×810 web cut (9.1 MB, CRF 26, faststart).
 |---|---|
 | `npm run dev` | Dev server on :4321 |
 | `npm run images` | Re-encode photography from `_source/photos` |
+| `npm run photos:restore` | Rebuild `_source/photos` from the photographer's zip (see below) |
 | `npm run build` | Images + production build into `dist/` |
 | `npm run brochure` | Build `Villa-Palladio-Brochure.pdf` (internal leave-behind) |
 | `npm run listing` | Build `listing/import.json` for the property vault |
 | `npm run preview` | Serve `dist/` locally |
+
+## Photography
+
+The 63 originals live in `_source/photos/`, which is **gitignored** — they are
+1.26 GB of 20 MB files and do not belong in the repository. Only the WebP
+derivatives in `public/media/` are committed.
+
+That means the mapping from Max's supplied filenames to the slugs the site uses
+is recorded in [`scripts/photo-manifest.json`](scripts/photo-manifest.json):
+each `pvNNN` with the original filename, its SHA-256 and its byte size. The
+manifest was derived by hashing both sides, so it cannot disagree with what is
+actually on disk.
+
+To rebuild the masters from the zip Max sent:
+
+```powershell
+npm run photos:restore -- "C:\path\to\updatedimages.zip"
+npm run images
+```
+
+The restore script extracts each member the manifest names, checks every byte
+against the recorded SHA-256, and refuses to write anything that does not match,
+so a truncated or different download fails loudly instead of quietly changing
+the photography.
+
+**Never reuse a filename for a different photograph.** Assets are served
+`Cache-Control: public, max-age=31536000, immutable`, and Cloudflare holds them
+at the edge, so replacing `pv004-2000.webp` with different content leaves
+visitors and the CDN showing the old picture indefinitely. Give a new set a new
+prefix — that is why the current files are `pv…` and the previous `pp…` files
+were retired rather than overwritten.
 
 ## The downloadable PDF
 
