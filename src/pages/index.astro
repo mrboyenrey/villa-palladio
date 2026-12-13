@@ -21,10 +21,8 @@ const title = `${property.name} — ${property.development}, ${property.town}`;
   <main id="main">
     <Hero />
     <Intro />
-    <Feature />
-    <Gallery />
 
-    <section id="film" class="bg-paper py-16 lg:py-24">
+    <section id="film" class="bg-paper pb-16 lg:pb-24">
       <div class="shell">
         <div
           class="flex flex-col gap-8 border-b border-stone pb-8 lg:flex-row lg:items-end lg:justify-between"
@@ -52,6 +50,9 @@ const title = `${property.name} — ${property.development}, ${property.town}`;
         <Film preload="none" />
       </div>
     </section>
+
+    <Feature />
+    <Gallery />
 
     <Detail />
     <Location />
